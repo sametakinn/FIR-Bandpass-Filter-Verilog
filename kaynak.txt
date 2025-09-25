@@ -1,0 +1,3 @@
+https://github.com/yaseensalah/Digital-Design-of-FIR-Filter
+https://github.com/SAFEERHYDER/Digital-System-Design/blob/master/FIR_Filter.v
+https://github.com/basemhesham/Digital-Design-of-FIR-Filter-Transposed-Structure/blob/main/sim/FIR_Filter_tb.v
